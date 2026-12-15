@@ -2,7 +2,7 @@
 <h3 align="center">AI & Full-Stack Engineer · Toronto 🇨🇦</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yousif-sarmad-16794692"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/yousif-sarmad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://portfolio.yousif-sarmad.workers.dev"><img src="https://img.shields.io/badge/Portfolio-111827?logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <img src="https://img.shields.io/badge/AWS_Certified-Solutions_Architect-FF9900?logo=amazonwebservices&logoColor=white" alt="AWS Certified Solutions Architect">
 </p>
@@ -56,4 +56,4 @@ I build products and the AI systems inside them, end to end, from prototype to d
 
 ## 📫 Let's talk
 
-Always happy to chat about LLM apps, RAG, or turning an AI demo into something a business will actually use. → [LinkedIn](https://www.linkedin.com/in/yousif-sarmad-16794692)
+Always happy to chat about LLM apps, RAG, or turning an AI demo into something a business will actually use. → [LinkedIn](https://www.linkedin.com/in/yousif-sarmad)
